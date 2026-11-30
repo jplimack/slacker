@@ -17,7 +17,7 @@ jobs:
     permissions:
       contents: write # release-please pushes the release branch and tag
       pull-requests: write # the release PR
-    uses: jplimack/github/.github/workflows/release-please.yaml@v2
+    uses: jplimack/github/.github/workflows/release-please.yaml@9fc9c467a2ee955a547b17680eebe9a66e466c9a # v2
     with:
       runs-on: ubicloud-standard-2
       preset: go

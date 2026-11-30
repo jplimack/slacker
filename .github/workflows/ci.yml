@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   go:
-    uses: jplimack/github/.github/workflows/go-ci.yaml@v2
+    uses: jplimack/github/.github/workflows/go-ci.yaml@9fc9c467a2ee955a547b17680eebe9a66e466c9a # v2
     with:
       runs-on: ubicloud-standard-2
 
@@ -32,7 +32,7 @@ jobs:
       - run: make check-generated
 
   actionlint:
-    uses: jplimack/github/.github/workflows/actionlint.yaml@v2
+    uses: jplimack/github/.github/workflows/actionlint.yaml@9fc9c467a2ee955a547b17680eebe9a66e466c9a # v2
     with:
       runs-on: ubicloud-standard-2
 
@@ -41,7 +41,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write # the sticky comment
-    uses: jplimack/github/.github/workflows/conventional-commits.yaml@v2
+    uses: jplimack/github/.github/workflows/conventional-commits.yaml@9fc9c467a2ee955a547b17680eebe9a66e466c9a # v2
     with:
       runs-on: ubicloud-standard-2
 

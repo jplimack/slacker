@@ -1,0 +1,16 @@
+{
+    "blocks": [
+        {
+            "type": "image",
+            "title": {
+                "type": "plain_text",
+                "text": "Please enjoy this photo of a kitten"
+            },
+            "block_id": "image4",
+            "slack_file": {
+                "id": "F0123456"
+            },
+            "alt_text": "An incredibly cute kitten."
+        }
+    ]
+}

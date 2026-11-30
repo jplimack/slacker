@@ -1,0 +1,10 @@
+{
+  "type": "button",
+  "text": {
+    "type": "plain_text",
+    "text": "Summarize with Slackbot"
+  },
+  "action_id": "summarize_incident",
+  "agent_prompt": "Summarize this incident and suggest next steps.",
+  "agent_prompt_display": "Summarize this incident"
+}

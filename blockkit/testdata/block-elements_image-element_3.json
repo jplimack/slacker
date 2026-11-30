@@ -1,0 +1,19 @@
+{
+    "blocks": [
+        {
+            "type": "section",
+            "block_id": "section567",
+            "text": {
+                "type": "mrkdwn",
+                "text": "This is a section block with an accessory image."
+            },
+            "accessory": {
+                "type": "image",
+                "slack_file": {
+                    "id": "F01234567"
+                },
+                "alt_text": "Slack file object."
+            }
+        }
+    ]
+}

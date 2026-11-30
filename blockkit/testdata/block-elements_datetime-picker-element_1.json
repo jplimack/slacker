@@ -1,0 +1,21 @@
+{
+    "blocks": [
+        {
+            "type": "input",
+            "element": {
+                "type": "datetimepicker",
+                "action_id": "datetimepicker-action"
+            },
+            "hint": {
+                "type": "plain_text",
+                "text": "This is some hint text",
+                "emoji": true
+            },
+            "label": {
+                "type": "plain_text",
+                "text": "Start date",
+                "emoji": true
+            }
+        }
+    ]
+}

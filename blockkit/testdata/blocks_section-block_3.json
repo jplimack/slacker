@@ -1,0 +1,20 @@
+{
+    "blocks": [
+        {
+            "type": "section",
+            "text": {
+                "text": "*Haley* has requested you set a deadline for finding a house",
+                "type": "mrkdwn"
+            },
+            "accessory": {
+                "type": "datepicker",
+                "action_id": "datepicker123",
+                "initial_date": "1990-04-28",
+                "placeholder": {
+                    "type": "plain_text",
+                    "text": "Select a date"
+                }
+            }
+        }
+    ]
+}

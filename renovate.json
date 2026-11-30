@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "github>jplimack/github:renovate#v2"
+    "github>tx0tx/github:renovate#v2"
   ],
   "postUpdateOptions": [
     "gomodTidy"
@@ -22,9 +22,9 @@
   ],
   "packageRules": [
     {
-      "description": "jplimack/github is used on its floating major tag (@v2) by rule; never pin it to a digest or bump it",
+      "description": "tx0tx/github is used on its floating major tag (@v2) by rule; never pin it to a digest or bump it",
       "matchDepNames": [
-        "jplimack/github"
+        "tx0tx/github"
       ],
       "enabled": false
     }

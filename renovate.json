@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "github>tx0tx/github:renovate#v2"
+    "github>tx0tx/github#v2"
   ],
   "postUpdateOptions": [
     "gomodTidy"

@@ -1,0 +1,86 @@
+# go-slack
+
+A Slack library for Go: Web API client, Block Kit builders, Events API / interactivity /
+slash command listeners over HTTP or Socket Mode, and an app manifest generator that derives
+exactly the OAuth scopes your app's features need from Slack's own specifications.
+
+```sh
+go get github.com/jplimack/go-slack
+```
+
+## Build an app; get its manifest
+
+```go
+a := app.New("Deploy Bot",
+	app.SocketMode(),                        // or app.HTTP("https://example.com/slack")
+	app.OnEvent("app_mention", onMention),
+	app.OnEvent("message", onMessage),       // message.channels, .groups, .im, .mpim
+	app.ConversationTypes(app.Public),       // ...narrowed to public channels
+	app.OnBlockAction("approve", onApprove), // turns interactivity on
+	app.WithSlashCommand(app.SlashCommand{Command: "/deploy", Description: "Deploy a service"}, onDeploy),
+	app.UsesMethods("chat.postMessage", "reactions.add"),
+)
+
+m, err := a.Manifest() // validated against the manifest JSON Schema
+yaml, _ := m.YAML()    // paste into api.slack.com/apps → App Manifest
+// bot scopes: app_mentions:read, channels:history, chat:write, commands, reactions:write
+
+// Serve it:
+http.Handle("/slack", a.HTTPHandler(os.Getenv("SLACK_SIGNING_SECRET")))
+// or: a.SocketModeClient(os.Getenv("SLACK_APP_TOKEN")).Run(ctx)
+```
+
+Each feature adds exactly the scopes Slack documents for it, and nothing else; the same
+options always produce byte-identical JSON and YAML. Where Slack lists alternative scopes
+(one per conversation type), `ConversationTypes` picks which you get.
+
+The same configuration can live in a file:
+
+```sh
+go run github.com/jplimack/go-slack/cmd/slackgen manifest -config deploy.json -format yaml
+```
+
+`deploy.json` is an `app.Config` (see `cmd/slackgen/testdata/deploy.json`).
+
+## Call the Web API
+
+```go
+c := slack.New(os.Getenv("SLACK_BOT_TOKEN"))
+_, err := c.PostMessage(ctx, &slack.Message{
+	Channel: "C0123456789",
+	Text:    "Deployed",
+	Blocks:  blockkit.Blocks{blockkit.NewSection(blockkit.NewMrkdwn("*api* is live"))},
+})
+
+// Any method by name; unknown methods and missing required arguments are refused locally.
+var out struct{ slack.Response; Channels []json.RawMessage `json:"channels"` }
+err = c.Call(ctx, "conversations.list", map[string]string{"limit": "100"}, &out)
+```
+
+HTTP 429 is retried after `Retry-After`; failures are `*slack.APIError`,
+`*slack.RateLimitedError` or `*slack.HTTPError`. `slack.NewWebhook(url).Send(ctx, msg)`
+posts to an incoming webhook.
+
+## Block Kit
+
+`blockkit` has typed builders for blocks, elements, composition objects and surfaces, checks
+Slack's documented limits locally (`ValidateBlocks`, `View.Validate`), and can ask Slack with
+`blockkit.Validate(ctx, client, blocks)` (the `blocks.validate` method).
+
+## Packages
+
+| Package | What |
+| --- | --- |
+| `app` | options → handlers + manifest + scopes |
+| `slack` | Web API client, incoming webhooks |
+| `blockkit` | Block Kit types, builders, validation |
+| `events` | request signing, Events API, interactivity, slash commands, `Router` |
+| `socketmode` | Socket Mode client (ack, reconnect, backoff) |
+| `manifest` | manifest types and validation generated from the JSON Schema |
+| `spec` | generated tables: methods, events, scopes per token type |
+
+## Generated code
+
+`make generate` regenerates `spec/tables_gen.go` and `manifest/manifest_gen.go` from the
+pinned specifications in `specs/` (sources and checksums in `specs/SOURCES.md`). CI fails if
+regeneration changes anything. `make ci` runs that check, lint and tests.

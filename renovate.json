@@ -19,5 +19,14 @@
       "datasourceTemplate": "github-releases",
       "depNameTemplate": "golangci/golangci-lint"
     }
+  ],
+  "packageRules": [
+    {
+      "description": "jplimack/github is used on its floating major tag (@v2) by rule; never pin it to a digest or bump it",
+      "matchDepNames": [
+        "jplimack/github"
+      ],
+      "enabled": false
+    }
   ]
 }

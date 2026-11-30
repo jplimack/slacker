@@ -16,7 +16,7 @@ import (
 
 	"github.com/coder/websocket"
 
-	"github.com/jplimack/go-slack/events"
+	"github.com/jplimack/slacker/events"
 )
 
 const (

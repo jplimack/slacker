@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jplimack/go-slack/blockkit"
+	"github.com/jplimack/slacker/blockkit"
 )
 
 func rep(n int) string { return strings.Repeat("a", n) }

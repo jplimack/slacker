@@ -7,7 +7,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/jplimack/go-slack/internal/gen"
+	"github.com/jplimack/slacker/internal/gen"
 )
 
 const specs = "../../specs"

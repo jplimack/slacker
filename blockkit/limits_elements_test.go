@@ -3,7 +3,7 @@ package blockkit_test
 import (
 	"testing"
 
-	"github.com/jplimack/go-slack/blockkit"
+	"github.com/jplimack/slacker/blockkit"
 )
 
 func TestLimitsElements(t *testing.T) {

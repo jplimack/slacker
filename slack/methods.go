@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/jplimack/go-slack/blockkit"
+	"github.com/jplimack/slacker/blockkit"
 )
 
 // AuthTestResponse is auth.test's answer.

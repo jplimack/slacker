@@ -1,4 +1,4 @@
-// Command slackgen generates go-slack's code from the pinned specifications and prints app
+// Command slackgen generates slacker's code from the pinned specifications and prints app
 // manifests for a deployment.
 //
 //	slackgen generate -specs specs -root .          # regenerate *_gen.go (go generate)
@@ -18,8 +18,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/jplimack/go-slack/app"
-	"github.com/jplimack/go-slack/internal/gen"
+	"github.com/jplimack/slacker/app"
+	"github.com/jplimack/slacker/internal/gen"
 )
 
 var (

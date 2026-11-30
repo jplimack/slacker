@@ -18,7 +18,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/jplimack/go-slack/spec"
+	"github.com/jplimack/slacker/spec"
 )
 
 const (
@@ -71,7 +71,7 @@ func New(token string, opts ...Option) *Client {
 		maxRetries: 3,
 		strict:     true,
 		log:        slog.New(slog.DiscardHandler),
-		userAgent:  "go-slack",
+		userAgent:  "slacker",
 		sleep:      sleepCtx,
 	}
 	for _, o := range opts {

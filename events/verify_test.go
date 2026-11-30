@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jplimack/go-slack/events"
+	"github.com/jplimack/slacker/events"
 )
 
 func TestVerify(t *testing.T) {

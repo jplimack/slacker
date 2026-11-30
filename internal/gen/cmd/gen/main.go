@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/jplimack/go-slack/internal/gen"
+	"github.com/jplimack/slacker/internal/gen"
 )
 
 func main() {

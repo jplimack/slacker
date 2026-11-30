@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jplimack/go-slack/manifest"
+	"github.com/jplimack/slacker/manifest"
 )
 
 // The two fixtures are slackapi/manifest-schema's own v1 test manifests (tests/manifests/v1).

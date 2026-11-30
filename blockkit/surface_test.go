@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jplimack/go-slack/blockkit"
+	"github.com/jplimack/slacker/blockkit"
 )
 
 func TestValidateBlocksSurfaces(t *testing.T) {

@@ -1,4 +1,4 @@
-module github.com/jplimack/go-slack
+module github.com/jplimack/slacker
 
 go 1.27.0
 

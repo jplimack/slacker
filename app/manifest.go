@@ -6,8 +6,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/jplimack/go-slack/manifest"
-	"github.com/jplimack/go-slack/spec"
+	"github.com/jplimack/slacker/manifest"
+	"github.com/jplimack/slacker/spec"
 )
 
 // Errors Manifest returns for a configuration it cannot turn into a manifest.

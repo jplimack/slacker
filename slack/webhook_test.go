@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jplimack/go-slack/slack"
+	"github.com/jplimack/slacker/slack"
 )
 
 func TestNewWebhookRejectsNonHTTPS(t *testing.T) {

@@ -114,7 +114,7 @@ func fetch(ctx context.Context, hc *http.Client, u string) ([]byte, error) {
 	if err != nil {
 		return nil, fmt.Errorf("request %s: %w", u, err)
 	}
-	req.Header.Set("User-Agent", "go-slack-slackdocs")
+	req.Header.Set("User-Agent", "slacker-slackdocs")
 	resp, err := hc.Do(req)
 	if err != nil {
 		return nil, fmt.Errorf("get %s: %w", u, err)

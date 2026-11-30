@@ -8,13 +8,53 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
-  ci:
+  go:
+    uses: jplimack/github/.github/workflows/go-ci.yaml@v2
+    with:
+      runs-on: ubicloud-standard-2
+
+  generated:
+    name: generated code is current
     runs-on: ubicloud-standard-2
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
         with:
           go-version-file: go.mod
-      - run: make ci
+      - run: make check-generated
+
+  actionlint:
+    uses: jplimack/github/.github/workflows/actionlint.yaml@v2
+    with:
+      runs-on: ubicloud-standard-2
+
+  commits:
+    if: github.event_name == 'pull_request'
+    permissions:
+      contents: read
+      pull-requests: write # the sticky comment
+    uses: jplimack/github/.github/workflows/conventional-commits.yaml@v2
+    with:
+      runs-on: ubicloud-standard-2
+
+  ci-gate:
+    name: ci-gate
+    if: always()
+    needs: [go, generated, actionlint, commits]
+    runs-on: ubicloud-standard-2
+    timeout-minutes: 5
+    steps:
+      - name: Every job succeeded or was skipped
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          jq -r 'to_entries[] | "\(.key)=\(.value.result)"' <<<"$NEEDS"
+          jq -e 'all(.[]; .result == "success" or .result == "skipped")' <<<"$NEEDS" >/dev/null

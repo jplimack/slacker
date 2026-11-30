@@ -1,0 +1,27 @@
+name: release
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  release:
+    permissions:
+      contents: write # release-please pushes the release branch and tag
+      pull-requests: write # the release PR
+    uses: jplimack/github/.github/workflows/release-please.yaml@v2
+    with:
+      runs-on: ubicloud-standard-2
+      preset: go
+      check-commits: false # ci.yml's commits job checks them
+      app-client-id: ${{ vars.APP_CLIENT_ID }}
+    secrets:
+      app-private-key: ${{ secrets.APP_PRIVATE_KEY }}

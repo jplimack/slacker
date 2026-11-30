@@ -1,0 +1,50 @@
+{
+  "_metadata": {
+    "major_version": 1
+  },
+  "display_information": {
+    "description": "Ships services",
+    "name": "Deploy Bot"
+  },
+  "features": {
+    "bot_user": {
+      "always_online": false,
+      "display_name": "Deploy Bot"
+    },
+    "slash_commands": [
+      {
+        "command": "/deploy",
+        "description": "Deploy a service",
+        "url": "https://deploy.example.com/slack",
+        "usage_hint": "[service]"
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": [
+        "app_mentions:read",
+        "channels:history",
+        "chat:write",
+        "commands",
+        "reactions:write"
+      ]
+    }
+  },
+  "settings": {
+    "event_subscriptions": {
+      "bot_events": [
+        "app_mention",
+        "message.channels"
+      ],
+      "request_url": "https://deploy.example.com/slack"
+    },
+    "interactivity": {
+      "is_enabled": true,
+      "request_url": "https://deploy.example.com/slack"
+    },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": false,
+    "token_rotation_enabled": false
+  }
+}

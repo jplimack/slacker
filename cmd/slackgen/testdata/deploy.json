@@ -1,0 +1,10 @@
+{
+  "name": "Deploy Bot",
+  "description": "Ships services",
+  "request_url": "https://deploy.example.com/slack",
+  "bot_events": ["app_mention", "message.channels"],
+  "interactivity": true,
+  "slash_commands": [{"command": "/deploy", "description": "Deploy a service", "usage_hint": "[service]"}],
+  "bot_methods": ["chat.postMessage", "reactions.add"],
+  "conversation_types": ["public"]
+}

@@ -15,8 +15,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jplimack/slacker/blockkit"
-	"github.com/jplimack/slacker/slack"
+	"github.com/tx0tx/slacker/blockkit"
+	"github.com/tx0tx/slacker/slack"
 )
 
 const fakeToken = "xoxb-test"

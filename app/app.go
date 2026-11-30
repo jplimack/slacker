@@ -17,8 +17,8 @@ import (
 	"net/http"
 	"slices"
 
-	"github.com/jplimack/slacker/events"
-	"github.com/jplimack/slacker/socketmode"
+	"github.com/tx0tx/slacker/events"
+	"github.com/tx0tx/slacker/socketmode"
 )
 
 // ConversationType narrows scopes that Slack documents per conversation type.

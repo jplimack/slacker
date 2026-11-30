@@ -16,7 +16,7 @@ import (
 
 	"github.com/coder/websocket"
 
-	"github.com/jplimack/slacker/events"
+	"github.com/tx0tx/slacker/events"
 )
 
 const (

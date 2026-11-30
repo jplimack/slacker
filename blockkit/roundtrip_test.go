@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jplimack/slacker/blockkit"
+	"github.com/tx0tx/slacker/blockkit"
 )
 
 // normalise decodes JSON into plain values and drops false booleans: every

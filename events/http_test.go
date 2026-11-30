@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jplimack/slacker/events"
+	"github.com/tx0tx/slacker/events"
 )
 
 func newHTTPRouter() *events.Router {

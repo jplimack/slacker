@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/jplimack/slacker/blockkit"
+	"github.com/tx0tx/slacker/blockkit"
 )
 
 func TestBuilderOutput(t *testing.T) {

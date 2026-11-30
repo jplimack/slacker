@@ -7,7 +7,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/jplimack/slacker/internal/gen"
+	"github.com/tx0tx/slacker/internal/gen"
 )
 
 const specs = "../../specs"

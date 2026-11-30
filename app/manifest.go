@@ -6,8 +6,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/jplimack/slacker/manifest"
-	"github.com/jplimack/slacker/spec"
+	"github.com/tx0tx/slacker/manifest"
+	"github.com/tx0tx/slacker/spec"
 )
 
 // Errors Manifest returns for a configuration it cannot turn into a manifest.

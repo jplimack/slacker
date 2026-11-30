@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jplimack/slacker/blockkit"
+	"github.com/tx0tx/slacker/blockkit"
 )
 
 func rep(n int) string { return strings.Repeat("a", n) }

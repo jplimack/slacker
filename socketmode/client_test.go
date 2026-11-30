@@ -13,8 +13,8 @@ import (
 
 	"github.com/coder/websocket"
 
-	"github.com/jplimack/slacker/events"
-	"github.com/jplimack/slacker/socketmode"
+	"github.com/tx0tx/slacker/events"
+	"github.com/tx0tx/slacker/socketmode"
 )
 
 const guard = 5 * time.Second

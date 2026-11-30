@@ -218,7 +218,7 @@ formatters:
   settings:
     goimports:
       local-prefixes:
-        - github.com/jplimack/slacker
+        - github.com/tx0tx/slacker
 
 issues:
   max-issues-per-linter: 0

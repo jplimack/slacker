@@ -18,8 +18,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/jplimack/slacker/app"
-	"github.com/jplimack/slacker/internal/gen"
+	"github.com/tx0tx/slacker/app"
+	"github.com/tx0tx/slacker/internal/gen"
 )
 
 var (

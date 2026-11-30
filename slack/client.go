@@ -18,7 +18,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/jplimack/slacker/spec"
+	"github.com/tx0tx/slacker/spec"
 )
 
 const (

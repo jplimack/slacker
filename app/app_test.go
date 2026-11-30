@@ -9,9 +9,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/jplimack/slacker/app"
-	"github.com/jplimack/slacker/events"
-	"github.com/jplimack/slacker/spec"
+	"github.com/tx0tx/slacker/app"
+	"github.com/tx0tx/slacker/events"
+	"github.com/tx0tx/slacker/spec"
 )
 
 var update = flag.Bool("update", false, "rewrite golden files")

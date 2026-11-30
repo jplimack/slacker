@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/jplimack/slacker/spec"
+	"github.com/tx0tx/slacker/spec"
 )
 
 func TestTablesAreSortedAndUnique(t *testing.T) {

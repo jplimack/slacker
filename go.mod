@@ -1,4 +1,4 @@
-module github.com/jplimack/slacker
+module github.com/tx0tx/slacker
 
 go 1.27.0
 

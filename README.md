@@ -5,7 +5,7 @@ slash command listeners over HTTP or Socket Mode, and an app manifest generator 
 exactly the OAuth scopes your app's features need from Slack's own specifications.
 
 ```sh
-go get github.com/jplimack/slacker
+go get github.com/tx0tx/slacker
 ```
 
 ## Build an app; get its manifest
@@ -37,7 +37,7 @@ options always produce byte-identical JSON and YAML. Where Slack lists alternati
 The same configuration can live in a file:
 
 ```sh
-go run github.com/jplimack/slacker/cmd/slackgen manifest -config deploy.json -format yaml
+go run github.com/tx0tx/slacker/cmd/slackgen manifest -config deploy.json -format yaml
 ```
 
 `deploy.json` is an `app.Config` (see `cmd/slackgen/testdata/deploy.json`).

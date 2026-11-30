@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/jplimack/slacker/blockkit"
+	"github.com/tx0tx/slacker/blockkit"
 )
 
 // ErrWebhookURL is returned for a webhook URL that is not an absolute https URL.

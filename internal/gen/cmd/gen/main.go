@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/jplimack/slacker/internal/gen"
+	"github.com/tx0tx/slacker/internal/gen"
 )
 
 func main() {

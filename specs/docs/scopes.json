@@ -1,0 +1,1148 @@
+[
+  {
+    "name": "admin",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Administer a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/admin"
+  },
+  {
+    "name": "admin.analytics:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Access analytics data about the organization",
+    "url": "https://docs.slack.dev/reference/scopes/admin.analytics.read"
+  },
+  {
+    "name": "admin.app_activities:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View execution logs within an organization",
+    "url": "https://docs.slack.dev/reference/scopes/admin.app_activities.read"
+  },
+  {
+    "name": "admin.apps:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View apps and app requests in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/admin.apps.read"
+  },
+  {
+    "name": "admin.apps:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Manage apps in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/admin.apps.write"
+  },
+  {
+    "name": "admin.barriers:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Read information barriers in the organization",
+    "url": "https://docs.slack.dev/reference/scopes/admin.barriers.read"
+  },
+  {
+    "name": "admin.barriers:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Manage information barriers in the organization",
+    "url": "https://docs.slack.dev/reference/scopes/admin.barriers.write"
+  },
+  {
+    "name": "admin.chat:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Read messages in conversations",
+    "url": "https://docs.slack.dev/reference/scopes/admin.chat.read"
+  },
+  {
+    "name": "admin.chat:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Delete, restore, and update messages in conversations",
+    "url": "https://docs.slack.dev/reference/scopes/admin.chat.write"
+  },
+  {
+    "name": "admin.conversations:manage_objects",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Manage channel details and create conversations related to external connections, objects, and records",
+    "url": "https://docs.slack.dev/reference/scopes/admin.conversations.manage_objects"
+  },
+  {
+    "name": "admin.conversations:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View the channel's member list, topic, purpose and channel name",
+    "url": "https://docs.slack.dev/reference/scopes/admin.conversations.read"
+  },
+  {
+    "name": "admin.conversations:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Start a new conversation, modify a conversation and modify channel details",
+    "url": "https://docs.slack.dev/reference/scopes/admin.conversations.write"
+  },
+  {
+    "name": "admin.invites:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View a workspace's invites and invite requests",
+    "url": "https://docs.slack.dev/reference/scopes/admin.invites.read"
+  },
+  {
+    "name": "admin.invites:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Invite members to a workspace and approve or deny invitation requests",
+    "url": "https://docs.slack.dev/reference/scopes/admin.invites.write"
+  },
+  {
+    "name": "admin.roles:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "List role assignments for your workspace.",
+    "url": "https://docs.slack.dev/reference/scopes/admin.roles.read"
+  },
+  {
+    "name": "admin.roles:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Add and remove role assignments for your workspace.",
+    "url": "https://docs.slack.dev/reference/scopes/admin.roles.write"
+  },
+  {
+    "name": "admin.skills:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View all Slackbot skills in an organization",
+    "url": "https://docs.slack.dev/reference/scopes/admin.skills.read"
+  },
+  {
+    "name": "admin.skills:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Publish and deploy Slackbot skills in an organization",
+    "url": "https://docs.slack.dev/reference/scopes/admin.skills.write"
+  },
+  {
+    "name": "admin.teams:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Access information about a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/admin.teams.read"
+  },
+  {
+    "name": "admin.teams:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Make changes to a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/admin.teams.write"
+  },
+  {
+    "name": "admin.usergroups:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Access information about user groups",
+    "url": "https://docs.slack.dev/reference/scopes/admin.usergroups.read"
+  },
+  {
+    "name": "admin.usergroups:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Make changes to your usergroups",
+    "url": "https://docs.slack.dev/reference/scopes/admin.usergroups.write"
+  },
+  {
+    "name": "admin.users:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Access a workspace's profile information",
+    "url": "https://docs.slack.dev/reference/scopes/admin.users.read"
+  },
+  {
+    "name": "admin.users:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Modify account information",
+    "url": "https://docs.slack.dev/reference/scopes/admin.users.write"
+  },
+  {
+    "name": "admin.workflows:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View all workflows in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/admin.workflows.read"
+  },
+  {
+    "name": "admin.workflows:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Manage workflows in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/admin.workflows.write"
+  },
+  {
+    "name": "app_configurations:read",
+    "token_types": [
+      "Configuration"
+    ],
+    "summary": "Read app configuration info via App Manifest APIs. When used by a manager app, access is restricted to apps created by that manager app.",
+    "url": "https://docs.slack.dev/reference/scopes/app_configurations.read"
+  },
+  {
+    "name": "app_configurations:write",
+    "token_types": [
+      "Configuration"
+    ],
+    "summary": "Create apps and write app configuration info via App Manifest APIs. When used by a manager app, access is restricted to apps created by that manager app.",
+    "url": "https://docs.slack.dev/reference/scopes/app_configurations.write"
+  },
+  {
+    "name": "app_mentions:read",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "View messages that directly mention your Slack app in conversations that the app is in",
+    "url": "https://docs.slack.dev/reference/scopes/app_mentions.read"
+  },
+  {
+    "name": "assistant:write",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Allow your Slack app to act as an App Agent",
+    "url": "https://docs.slack.dev/reference/scopes/assistant.write"
+  },
+  {
+    "name": "auditlogs:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View events from all workspaces, channels and users (Enterprise orgs only)",
+    "url": "https://docs.slack.dev/reference/scopes/auditlogs.read"
+  },
+  {
+    "name": "authorizations:read",
+    "token_types": [
+      "App-level"
+    ],
+    "summary": "Grants permission to list authorizations associated with the Events API",
+    "url": "https://docs.slack.dev/reference/scopes/authorizations.read"
+  },
+  {
+    "name": "bookmarks:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "List bookmarks",
+    "url": "https://docs.slack.dev/reference/scopes/bookmarks.read"
+  },
+  {
+    "name": "bookmarks:write",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Create, edit, and remove bookmarks",
+    "url": "https://docs.slack.dev/reference/scopes/bookmarks.write"
+  },
+  {
+    "name": "bot",
+    "token_types": [
+      "Legacy Bot"
+    ],
+    "summary": "Add the ability for people to direct message or mention @your_slack_app",
+    "url": "https://docs.slack.dev/reference/scopes/bot"
+  },
+  {
+    "name": "calls:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View information about ongoing and past calls",
+    "url": "https://docs.slack.dev/reference/scopes/calls.read"
+  },
+  {
+    "name": "calls:write",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Start and manage calls in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/calls.write"
+  },
+  {
+    "name": "canvases:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Access contents of canvases created inside Slack.",
+    "url": "https://docs.slack.dev/reference/scopes/canvases.read"
+  },
+  {
+    "name": "canvases:write",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "your Slack app will be able to create, edit and remove canvases, Create, edit and remove canvases",
+    "url": "https://docs.slack.dev/reference/scopes/canvases.write"
+  },
+  {
+    "name": "channels:history",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View messages and other content in public channels that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/channels.history"
+  },
+  {
+    "name": "channels:join",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Join public channels in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/channels.join"
+  },
+  {
+    "name": "channels:manage",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Manage public channels that your Slack app has been added to and create new ones",
+    "url": "https://docs.slack.dev/reference/scopes/channels.manage"
+  },
+  {
+    "name": "channels:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View basic information about public channels in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/channels.read"
+  },
+  {
+    "name": "channels:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Manage a user's public channels and create new ones on a user's behalf",
+    "url": "https://docs.slack.dev/reference/scopes/channels.write"
+  },
+  {
+    "name": "channels:write.invites",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Invite members to public channels",
+    "url": "https://docs.slack.dev/reference/scopes/channels.write.invites"
+  },
+  {
+    "name": "channels:write.topic",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Set the description of public channels",
+    "url": "https://docs.slack.dev/reference/scopes/channels.write.topic"
+  },
+  {
+    "name": "chat:write",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "Send messages as your Slack app",
+    "url": "https://docs.slack.dev/reference/scopes/chat.write"
+  },
+  {
+    "name": "chat:write.customize",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Send messages as your Slack app with a customized username and avatar",
+    "url": "https://docs.slack.dev/reference/scopes/chat.write.customize"
+  },
+  {
+    "name": "chat:write.public",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Send messages to channels your Slack app isn't a member of",
+    "url": "https://docs.slack.dev/reference/scopes/chat.write.public"
+  },
+  {
+    "name": "client",
+    "summary": "Receive all events from a workspace in real time",
+    "url": "https://docs.slack.dev/reference/scopes/client"
+  },
+  {
+    "name": "code_channels:manage",
+    "token_types": [
+      "Bot"
+    ],
+    "summary": "Create and manage code channels and their properties",
+    "url": "https://docs.slack.dev/reference/scopes/code_channels.manage"
+  },
+  {
+    "name": "commands",
+    "token_types": [
+      "Bot"
+    ],
+    "summary": "Add shortcuts and slash commands that people can use",
+    "url": "https://docs.slack.dev/reference/scopes/commands"
+  },
+  {
+    "name": "connections:write",
+    "token_types": [
+      "App-level"
+    ],
+    "summary": "Grants permission to generate websocket URIs and connect to Socket Mode",
+    "url": "https://docs.slack.dev/reference/scopes/connections.write"
+  },
+  {
+    "name": "conversations.connect:manage",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Allows your Slack app to manage Slack Connect channels",
+    "url": "https://docs.slack.dev/reference/scopes/conversations.connect.manage"
+  },
+  {
+    "name": "conversations.connect:read",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Receive Slack Connect invite events sent to the channels your Slack app is in",
+    "url": "https://docs.slack.dev/reference/scopes/conversations.connect.read"
+  },
+  {
+    "name": "conversations.connect:write",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Create Slack Connect invitations for channels that your Slack app has been added to, and accept invitations sent to your Slack app",
+    "url": "https://docs.slack.dev/reference/scopes/conversations.connect.write"
+  },
+  {
+    "name": "datastore:read",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "View and see data from Slack App Datastore",
+    "url": "https://docs.slack.dev/reference/scopes/datastore.read"
+  },
+  {
+    "name": "datastore:write",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Write data to Slack App Datastore",
+    "url": "https://docs.slack.dev/reference/scopes/datastore.write"
+  },
+  {
+    "name": "developer_accounts:write",
+    "token_types": [
+      "Bot"
+    ],
+    "summary": "Create a Slack developer account on behalf of a user",
+    "url": "https://docs.slack.dev/reference/scopes/developer_accounts.write"
+  },
+  {
+    "name": "developer_sandboxes:read",
+    "token_types": [
+      "Bot"
+    ],
+    "summary": "View information about a developer's sandboxes",
+    "url": "https://docs.slack.dev/reference/scopes/developer_sandboxes.read"
+  },
+  {
+    "name": "developer_sandboxes:write",
+    "token_types": [
+      "Bot"
+    ],
+    "summary": "Create a sandbox on behalf of a developer",
+    "url": "https://docs.slack.dev/reference/scopes/developer_sandboxes.write"
+  },
+  {
+    "name": "dnd:read",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "View Do Not Disturb settings for people in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/dnd.read"
+  },
+  {
+    "name": "dnd:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Edit a user's Do Not Disturb settings",
+    "url": "https://docs.slack.dev/reference/scopes/dnd.write"
+  },
+  {
+    "name": "email",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View a user's email address",
+    "url": "https://docs.slack.dev/reference/scopes/email"
+  },
+  {
+    "name": "emoji:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View custom emoji in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/emoji.read"
+  },
+  {
+    "name": "files:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View files shared in channels and conversations that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/files.read"
+  },
+  {
+    "name": "files:write",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "Upload, edit, and delete files as your Slack app",
+    "url": "https://docs.slack.dev/reference/scopes/files.write"
+  },
+  {
+    "name": "groups:history",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View messages and other content in private channels that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/groups.history"
+  },
+  {
+    "name": "groups:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View basic information about private channels that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/groups.read"
+  },
+  {
+    "name": "groups:write",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Manage private channels that your Slack app has been added to and create new ones",
+    "url": "https://docs.slack.dev/reference/scopes/groups.write"
+  },
+  {
+    "name": "groups:write.invites",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Invite members to private channels",
+    "url": "https://docs.slack.dev/reference/scopes/groups.write.invites"
+  },
+  {
+    "name": "groups:write.topic",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Set the description of private channels",
+    "url": "https://docs.slack.dev/reference/scopes/groups.write.topic"
+  },
+  {
+    "name": "hosting:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View and see information about Slack apps",
+    "url": "https://docs.slack.dev/reference/scopes/hosting.read"
+  },
+  {
+    "name": "identify",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View information about a user's identity",
+    "url": "https://docs.slack.dev/reference/scopes/identify"
+  },
+  {
+    "name": "im:history",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View messages and other content in direct messages that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/im.history"
+  },
+  {
+    "name": "im:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View basic information about direct messages that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/im.read"
+  },
+  {
+    "name": "im:write",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Start direct messages with people",
+    "url": "https://docs.slack.dev/reference/scopes/im.write"
+  },
+  {
+    "name": "im:write.topic",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Set the description in direct messages",
+    "url": "https://docs.slack.dev/reference/scopes/im.write.topic"
+  },
+  {
+    "name": "incoming-webhook",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Post messages to specific channels in Slack",
+    "url": "https://docs.slack.dev/reference/scopes/incoming-webhook"
+  },
+  {
+    "name": "links.embed:write",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "Embed video player URLs in messages and app surfaces",
+    "url": "https://docs.slack.dev/reference/scopes/links.embed.write"
+  },
+  {
+    "name": "links:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View URLs in messages",
+    "url": "https://docs.slack.dev/reference/scopes/links.read"
+  },
+  {
+    "name": "links:write",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Show previews of URLs in messages",
+    "url": "https://docs.slack.dev/reference/scopes/links.write"
+  },
+  {
+    "name": "lists:read",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "View Slack Lists",
+    "url": "https://docs.slack.dev/reference/scopes/lists.read"
+  },
+  {
+    "name": "lists:write",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "Create, edit, and delete Slack Lists",
+    "url": "https://docs.slack.dev/reference/scopes/lists.write"
+  },
+  {
+    "name": "managed_apps:install",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "Install managed child apps on workspaces",
+    "url": "https://docs.slack.dev/reference/scopes/managed_apps.install"
+  },
+  {
+    "name": "mcp:connect",
+    "token_types": [
+      "Bot"
+    ],
+    "summary": "Allows your slack app to connect to Slack's AI features through Model Context Protocol (MCP) servers",
+    "url": "https://docs.slack.dev/reference/scopes/mcp.connect"
+  },
+  {
+    "name": "metadata.message:read",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Allows your Slack app to read message metadata in channels that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/metadata.message.read"
+  },
+  {
+    "name": "mpim:history",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View messages and other content in group direct messages that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/mpim.history"
+  },
+  {
+    "name": "mpim:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View basic information about group direct messages that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/mpim.read"
+  },
+  {
+    "name": "mpim:write",
+    "token_types": [
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Start group direct messages with people",
+    "url": "https://docs.slack.dev/reference/scopes/mpim.write"
+  },
+  {
+    "name": "mpim:write.topic",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Set the description in group direct messages",
+    "url": "https://docs.slack.dev/reference/scopes/mpim.write.topic"
+  },
+  {
+    "name": "openid",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View information about a user's identity",
+    "url": "https://docs.slack.dev/reference/scopes/openid"
+  },
+  {
+    "name": "pins:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View pinned content in channels and conversations that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/pins.read"
+  },
+  {
+    "name": "pins:write",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Add and remove pinned messages and files",
+    "url": "https://docs.slack.dev/reference/scopes/pins.write"
+  },
+  {
+    "name": "profile",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View a user's Slack avatar and Slack workspace's basic information",
+    "url": "https://docs.slack.dev/reference/scopes/profile"
+  },
+  {
+    "name": "reactions:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View emoji reactions and their associated content in channels and conversations that your Slack app has been added to",
+    "url": "https://docs.slack.dev/reference/scopes/reactions.read"
+  },
+  {
+    "name": "reactions:write",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Add and edit emoji reactions",
+    "url": "https://docs.slack.dev/reference/scopes/reactions.write"
+  },
+  {
+    "name": "reminders:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View reminders created by your Slack app",
+    "url": "https://docs.slack.dev/reference/scopes/reminders.read"
+  },
+  {
+    "name": "reminders:write",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Add, remove, or mark reminders as complete",
+    "url": "https://docs.slack.dev/reference/scopes/reminders.write"
+  },
+  {
+    "name": "remote_files:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View remote files added by the app in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/remote_files.read"
+  },
+  {
+    "name": "remote_files:share",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Share remote files on a user's behalf",
+    "url": "https://docs.slack.dev/reference/scopes/remote_files.share"
+  },
+  {
+    "name": "remote_files:write",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Add, edit, and delete remote files on a user's behalf",
+    "url": "https://docs.slack.dev/reference/scopes/remote_files.write"
+  },
+  {
+    "name": "search:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Search a workspace's content",
+    "url": "https://docs.slack.dev/reference/scopes/search.read"
+  },
+  {
+    "name": "search:read.enterprise",
+    "token_types": [
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Search content in your enterprise.",
+    "url": "https://docs.slack.dev/reference/scopes/search.read.enterprise"
+  },
+  {
+    "name": "search:read.files",
+    "token_types": [
+      "Bot",
+      "Legacy Bot",
+      "User"
+    ],
+    "summary": "Search a workspace's content in files",
+    "url": "https://docs.slack.dev/reference/scopes/search.read.files"
+  },
+  {
+    "name": "search:read.im",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Search a workspace's content in direct messages",
+    "url": "https://docs.slack.dev/reference/scopes/search.read.im"
+  },
+  {
+    "name": "search:read.mpim",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Search a workspace's content in group direct messages",
+    "url": "https://docs.slack.dev/reference/scopes/search.read.mpim"
+  },
+  {
+    "name": "search:read.private",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Search a workspace's content in private channels",
+    "url": "https://docs.slack.dev/reference/scopes/search.read.private"
+  },
+  {
+    "name": "search:read.public",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "Search a workspace's content in public channels",
+    "url": "https://docs.slack.dev/reference/scopes/search.read.public"
+  },
+  {
+    "name": "search:read.users",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "Search a workspace's users",
+    "url": "https://docs.slack.dev/reference/scopes/search.read.users"
+  },
+  {
+    "name": "skills:read",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "View Slackbot skills a user or app can access",
+    "url": "https://docs.slack.dev/reference/scopes/skills.read"
+  },
+  {
+    "name": "skills:write",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "Create, edit, and remove Slackbot skills as a user or app, and manage their skill library",
+    "url": "https://docs.slack.dev/reference/scopes/skills.write"
+  },
+  {
+    "name": "stars:read",
+    "token_types": [
+      "User"
+    ],
+    "summary": "View a user's starred messages and files",
+    "url": "https://docs.slack.dev/reference/scopes/stars.read"
+  },
+  {
+    "name": "stars:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Add or remove stars for a user",
+    "url": "https://docs.slack.dev/reference/scopes/stars.write"
+  },
+  {
+    "name": "team.billing:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Allows your Slack app to read the billing plan for workspaces your Slack app has been installed to",
+    "url": "https://docs.slack.dev/reference/scopes/team.billing.read"
+  },
+  {
+    "name": "team.preferences:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Allows your Slack app to read the preferences for workspaces your Slack app has been installed to",
+    "url": "https://docs.slack.dev/reference/scopes/team.preferences.read"
+  },
+  {
+    "name": "team:read",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "View the name, email domain, and icon for workspaces your Slack app is connected to",
+    "url": "https://docs.slack.dev/reference/scopes/team.read"
+  },
+  {
+    "name": "tokens.basic",
+    "token_types": [
+      "User",
+      "Bot",
+      "Legacy Bot"
+    ],
+    "summary": "Execute methods without needing a scope",
+    "url": "https://docs.slack.dev/reference/scopes/tokens.basic"
+  },
+  {
+    "name": "triggers:read",
+    "token_types": [
+      "Bot"
+    ],
+    "summary": "Read new Platform triggers",
+    "url": "https://docs.slack.dev/reference/scopes/triggers.read"
+  },
+  {
+    "name": "triggers:write",
+    "token_types": [
+      "Bot"
+    ],
+    "summary": "Create new Platform triggers",
+    "url": "https://docs.slack.dev/reference/scopes/triggers.write"
+  },
+  {
+    "name": "usergroups:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View user groups in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/usergroups.read"
+  },
+  {
+    "name": "usergroups:write",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Create and manage user groups",
+    "url": "https://docs.slack.dev/reference/scopes/usergroups.write"
+  },
+  {
+    "name": "users.profile:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View profile details about people in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/users.profile.read"
+  },
+  {
+    "name": "users.profile:write",
+    "token_types": [
+      "User"
+    ],
+    "summary": "Edit a user's profile information and status",
+    "url": "https://docs.slack.dev/reference/scopes/users.profile.write"
+  },
+  {
+    "name": "users:read",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View people in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/users.read"
+  },
+  {
+    "name": "users:read.email",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "View email addresses of people in a workspace",
+    "url": "https://docs.slack.dev/reference/scopes/users.read.email"
+  },
+  {
+    "name": "users:write",
+    "token_types": [
+      "Bot",
+      "User",
+      "Legacy Bot"
+    ],
+    "summary": "Set presence for your Slack app",
+    "url": "https://docs.slack.dev/reference/scopes/users.write"
+  },
+  {
+    "name": "workflows.templates:read",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "Manage Slack workflow template on user's behalf",
+    "url": "https://docs.slack.dev/reference/scopes/workflows.templates.read"
+  },
+  {
+    "name": "workflows.templates:write",
+    "token_types": [
+      "Bot",
+      "User"
+    ],
+    "summary": "Write Slack workflow template on user's behalf",
+    "url": "https://docs.slack.dev/reference/scopes/workflows.templates.write"
+  }
+]

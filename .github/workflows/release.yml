@@ -2,6 +2,10 @@ name: release
 
 on:
   pull_request:
+    paths:
+      - release-please-config.json
+      - .release-please-manifest.json
+      - .github/workflows/release.yml
   push:
     branches: [main]
 

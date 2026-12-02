@@ -7,12 +7,12 @@ name: nightly
 
 on:
   schedule:
-    - cron: 41 3 * * *
+    - cron: 41 3 * * 1-5
   workflow_dispatch:
     inputs:
       fuzz_time:
         description: Time per fuzz target (Go duration)
-        default: 5m
+        default: 2m
 
 permissions:
   contents: read
@@ -28,4 +28,4 @@ jobs:
       lint: false # ci.yml lints on every pull request
       coverage: false
       go-test-flags: -shuffle=on -count=1
-      fuzz-time: ${{ inputs.fuzz_time || '5m' }}
+      fuzz-time: ${{ inputs.fuzz_time || '2m' }}

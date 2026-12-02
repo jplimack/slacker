@@ -10,7 +10,7 @@ import (
 	"github.com/tx0tx/slacker/internal/gen"
 )
 
-const specs = "../../specs"
+const specs = "../../api"
 
 // TestGeneratedFilesAreCurrent fails when a committed *_gen.go file differs from what the
 // pinned specs generate (run make generate).
@@ -53,7 +53,7 @@ func TestGenerationIsDeterministic(t *testing.T) {
 func TestWriteMatchesGenerate(t *testing.T) {
 	t.Parallel()
 	root := t.TempDir()
-	for _, d := range []string{"spec", "manifest"} {
+	for _, d := range []string{"pkg/spec", "pkg/manifest"} {
 		if err := os.MkdirAll(filepath.Join(root, d), 0o750); err != nil {
 			t.Fatal(err)
 		}

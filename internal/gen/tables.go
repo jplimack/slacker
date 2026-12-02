@@ -156,7 +156,7 @@ func mapStrings(in []string, f func(string) string) []string {
 // Tables renders spec/tables_gen.go.
 func Tables(s *Sources) ([]byte, error) {
 	var b strings.Builder
-	b.WriteString(header("specs/docs/*.json, specs/webapi/slack_web.api.slack.com.json"))
+	b.WriteString(header("api/docs/*.json, api/webapi/slack_web.api.slack.com.json"))
 	b.WriteString("package spec\n\n")
 	if err := writeMethods(&b, s); err != nil {
 		return nil, err
@@ -165,7 +165,7 @@ func Tables(s *Sources) ([]byte, error) {
 	if err := writeScopes(&b, s); err != nil {
 		return nil, err
 	}
-	return formatGo("spec/tables_gen.go", b.String())
+	return formatGo("pkg/spec/tables_gen.go", b.String())
 }
 
 func writeMethods(b *strings.Builder, s *Sources) error {

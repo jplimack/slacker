@@ -78,16 +78,16 @@ Slack's documented limits locally (`ValidateBlocks`, `View.Validate`), and can a
 
 | Package | What |
 | --- | --- |
-| `app` | options → handlers + manifest + scopes |
-| `slack` | Web API client, incoming webhooks |
-| `blockkit` | Block Kit types, builders, validation |
-| `events` | request signing, Events API, interactivity, slash commands, `Router` |
-| `socketmode` | Socket Mode client (ack, reconnect, backoff) |
-| `manifest` | manifest types and validation generated from the JSON Schema |
-| `spec` | generated tables: methods, events, scopes per token type |
+| `pkg/app` | options → handlers + manifest + scopes |
+| `pkg/slack` | Web API client, incoming webhooks |
+| `pkg/blockkit` | Block Kit types, builders, validation |
+| `pkg/events` | request signing, Events API, interactivity, slash commands, `Router` |
+| `pkg/socketmode` | Socket Mode client (ack, reconnect, backoff) |
+| `pkg/manifest` | manifest types and validation generated from the JSON Schema |
+| `pkg/spec` | generated tables: methods, events, scopes per token type |
 
 ## Generated code
 
-`make generate` regenerates `spec/tables_gen.go` and `manifest/manifest_gen.go` from the
-pinned specifications in `specs/` (sources and checksums in `specs/SOURCES.md`). CI fails if
+`make generate` regenerates `pkg/spec/tables_gen.go` and `pkg/manifest/manifest_gen.go` from the
+pinned specifications in `api/` (sources and checksums in `api/SOURCES.md`). CI fails if
 regeneration changes anything. `make ci` runs that check, lint and tests.

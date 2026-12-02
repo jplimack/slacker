@@ -119,7 +119,7 @@ func ManifestTypes(root *Schema) ([]byte, error) {
 		return nil, err
 	}
 	var b strings.Builder
-	b.WriteString(header("specs/manifest/manifest.schema.1.0.0.json"))
+	b.WriteString(header("api/manifest/manifest.schema.1.0.0.json"))
 	b.WriteString("package manifest\n\nimport (\n\"encoding/json\"\n\"regexp\"\n)\n\n")
 	b.WriteString("var _ = json.RawMessage(nil)\n\n")
 	// g.types grows while rendering (inline objects are named on first use), so this is a queue.
@@ -140,7 +140,7 @@ func ManifestTypes(root *Schema) ([]byte, error) {
 		fmt.Fprintf(&b, "%s,\n", strconv.Quote(p))
 	}
 	b.WriteString("}\n")
-	return formatGo("manifest/manifest_gen.go", b.String())
+	return formatGo("pkg/manifest/manifest_gen.go", b.String())
 }
 
 func (g *schemaGen) resolve(s *Schema) (*Schema, string, error) {

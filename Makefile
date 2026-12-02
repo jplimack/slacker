@@ -10,11 +10,11 @@ GOLANGCI_LINT_VERSION ?= v2.15.0
 help: ## List targets
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "%-18s %s\n", $$1, $$2}'
 
-generate: ## Regenerate Go code from the pinned specs in specs/
+generate: ## Regenerate Go code from the pinned specs in api/
 	go generate ./...
 
-specs-docs: ## Re-extract specs/docs/*.json from docs.slack.dev (network; review the diff)
-	go run ./cmd/slackdocs -out specs/docs
+specs-docs: ## Re-extract api/docs/*.json from docs.slack.dev (network; review the diff)
+	go run ./tools/slackdocs -out api/docs
 
 test: ## Run all tests with the race detector
 	go test -race -count=1 ./...

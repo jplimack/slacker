@@ -1,7 +1,5 @@
-// Command slackgen generates slacker's code from the pinned specifications and prints app
-// manifests for a deployment.
+// Command slackgen prints the Slack app manifest for a deployment.
 //
-//	slackgen generate -specs specs -root .          # regenerate *_gen.go (go generate)
 //	slackgen manifest -config deploy.json [-format yaml|json]
 //
 // The manifest subcommand reads an app.Config as JSON (the same struct the app package's
@@ -18,12 +16,11 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/tx0tx/slacker/app"
-	"github.com/tx0tx/slacker/internal/gen"
+	"github.com/tx0tx/slacker/pkg/app"
 )
 
 var (
-	errUsage  = errors.New("usage: slackgen generate|manifest [flags]")
+	errUsage  = errors.New("usage: slackgen manifest [flags]")
 	errFormat = errors.New("-format must be yaml or json")
 )
 
@@ -35,33 +32,17 @@ func main() {
 }
 
 func run(args []string, stdout, stderr io.Writer) error {
-	if len(args) == 0 {
+	if len(args) == 0 || args[0] != "manifest" {
 		return errUsage
 	}
-	switch args[0] {
-	case "generate":
-		fs := flag.NewFlagSet("generate", flag.ContinueOnError)
-		fs.SetOutput(stderr)
-		specs := fs.String("specs", "specs", "directory holding the pinned specifications")
-		root := fs.String("root", ".", "module root to write generated files under")
-		if err := fs.Parse(args[1:]); err != nil {
-			return fmt.Errorf("generate: %w", err)
-		}
-		if err := gen.Write(*specs, *root); err != nil {
-			return fmt.Errorf("generate: %w", err)
-		}
-		return nil
-	case "manifest":
-		fs := flag.NewFlagSet("manifest", flag.ContinueOnError)
-		fs.SetOutput(stderr)
-		cfgPath := fs.String("config", "", "deployment config (JSON app.Config)")
-		format := fs.String("format", "yaml", "yaml or json")
-		if err := fs.Parse(args[1:]); err != nil {
-			return fmt.Errorf("manifest: %w", err)
-		}
-		return printManifest(*cfgPath, *format, stdout, stderr)
+	fs := flag.NewFlagSet("manifest", flag.ContinueOnError)
+	fs.SetOutput(stderr)
+	cfgPath := fs.String("config", "", "deployment config (JSON app.Config)")
+	format := fs.String("format", "yaml", "yaml or json")
+	if err := fs.Parse(args[1:]); err != nil {
+		return fmt.Errorf("manifest: %w", err)
 	}
-	return errUsage
+	return printManifest(*cfgPath, *format, stdout, stderr)
 }
 
 func printManifest(cfgPath, format string, stdout, stderr io.Writer) error {

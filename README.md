@@ -1,5 +1,12 @@
 # slacker
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/tx0tx/slacker.svg)](https://pkg.go.dev/github.com/tx0tx/slacker)
+[![ci](https://github.com/tx0tx/slacker/actions/workflows/ci.yml/badge.svg)](https://github.com/tx0tx/slacker/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/tx0tx/slacker?filter=v*&sort=semver)](https://github.com/tx0tx/slacker/releases)
+[![go](https://img.shields.io/github/go-mod/go-version/tx0tx/slacker)](go.mod)
+[![license](https://img.shields.io/github/license/tx0tx/slacker)](LICENSE)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tx0tx/slacker/badge)](https://scorecard.dev/viewer/?uri=github.com/tx0tx/slacker)
+
 A Slack library for Go: Web API client, Block Kit builders, Events API / interactivity /
 slash command listeners over HTTP or Socket Mode, and an app manifest generator that derives
 exactly the OAuth scopes your app's features need from Slack's own specifications.

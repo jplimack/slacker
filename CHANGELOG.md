@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.2.0](https://github.com/tx0tx/slacker/compare/v0.1.0...v0.2.0) (2026-12-04)
+
+
+### ⚠ BREAKING CHANGES
+
+* import paths are now github.com/tx0tx/slacker/pkg/<name>, and slackgen no longer has a generate subcommand (use make generate).
+
+### refactor
+
+* adopt golang-standards project layout ([90220c3](https://github.com/tx0tx/slacker/commit/90220c3eeabd74dbbf0ec5f02e25eecefb2b30fd))
+
+
+### Documentation
+
+* add badges and OpenSSF Scorecard ([fd739dc](https://github.com/tx0tx/slacker/commit/fd739dc4909eeb4e057c8e1acb5702c2f9fc032b))
+
 ## 0.1.0 (2026-11-30)
 
 
